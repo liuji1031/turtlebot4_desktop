@@ -41,7 +41,7 @@ def generate_launch_description():
     pkg_turtlebot4_viz = get_package_share_directory('turtlebot4_viz')
 
     rviz2_config = PathJoinSubstitution(
-        [pkg_turtlebot4_viz, 'rviz', 'navigation.rviz'])
+        [pkg_turtlebot4_viz, 'rviz', 'navigation_custom.rviz'])
 
     namespace = LaunchConfiguration('namespace')
 
